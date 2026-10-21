@@ -10,12 +10,13 @@ _A one-paragraph introduction for readers new to this data product._
 | Source tables (planned / refused) | 16 / 0 |
 | Source columns | 95 |
 | Silver models | 16 |
-| Gold marts | 0 |
+| Gold marts | 4 |
 | Other dbt models (e.g. Pentaho translations) | 0 |
-| Generated dbt tests | 114 |
+| Generated dbt tests | 118 |
+| dbt tests in the last run (failed / run) | 0 / 123 |
 | Reconciliation (green / diverged / unverified) | 16 / 0 / 0 |
-| Health states | healthy: 32 |
-| Proposals in the repository | 1 |
+| Health states | healthy: 36 |
+| Proposals in the repository | 5 |
 
 ## Contents
 
@@ -39,9 +40,9 @@ Every page is generated from the deployed plan (`lakehouse.lock.json`), the gene
 |  |  |
 |---|---|
 | Pipeline repository | `pipeline` |
-| Pipeline commit | `efeeffd` |
+| Pipeline commit | `c86ac88` |
 | Plan format | 3 |
 | Source catalog (Trino) | `pagila` |
 | Target catalog (Iceberg) | `iceberg` |
-| Evidence collected | 2026-10-21 15:32 UTC |
+| Evidence collected | 2026-10-21 16:35 UTC |
 | Generated | 2026-10-21 |

@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__language.sql` |
 | Materialized | table |
 | Key | language_id |
+| Last dbt run | ✅ success in 0.3s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -23,10 +24,10 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `language_id` | unique | primary-key | the source's primary key | — |
-| `language_id` | not_null | not-null | the source column is NOT NULL | — |
-| `name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `language_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `language_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

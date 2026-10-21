@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__film_embedding.sql` |
 | Materialized | table |
 | Key | film_id |
+| Last dbt run | ✅ success in 0.3s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -23,11 +24,11 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `film_id` | unique | primary-key | the source's primary key | — |
-| `film_id` | not_null | not-null | the source column is NOT NULL | — |
-| `film_id` | relationships → public__film.film_id | foreign-key | foreign key film_embedding_film_id_fkey | — |
-| `embedding` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `film_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `film_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `film_id` | relationships → public__film.film_id | foreign-key | foreign key film_embedding_film_id_fkey | ✅ pass |
+| `embedding` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

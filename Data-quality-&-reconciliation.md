@@ -1,14 +1,14 @@
 <!-- ekos-docs:managed -->
 # Data quality & reconciliation
 
-> Evidence collected 2026-10-21 15:32 UTC at pipeline commit `efeeffd`.
+> Evidence collected 2026-10-21 16:35 UTC at pipeline commit `c86ac88`.
 
 | Area | Result |  | Notes |
 |---|---|---|---|
 | [Source ↔ bronze reconciliation](Reconciliation-results) | 16 green, 0 diverged, 0 unverified | ✅ | planted controls missed: 0 |
-| [dbt data tests](Data-quality-tests) | 114 defined, no run results | — |  |
-| [Code quality (lakehouse check)](Code-quality) | 7/7 metrics met | ✅ |  |
-| [Pipeline health](Pipeline-health) | healthy: 32 | ✅ |  |
+| [dbt data tests](Data-quality-tests) | 123/123 passed | ✅ | 118 tests defined |
+| [Code quality (lakehouse check)](Code-quality) | 6/7 metrics met | ❌ | lint |
+| [Pipeline health](Pipeline-health) | healthy: 36 | ✅ |  |
 
 ## What is checked, and how
 

@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__actor.sql` |
 | Materialized | table |
 | Key | actor_id |
+| Last dbt run | ✅ success in 0.5s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -24,11 +25,11 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `actor_id` | unique | primary-key | the source's primary key | — |
-| `actor_id` | not_null | not-null | the source column is NOT NULL | — |
-| `first_name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `actor_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `actor_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `first_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

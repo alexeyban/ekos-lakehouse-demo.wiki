@@ -94,21 +94,21 @@ Last reconciliation: **✅ green** — control fired. [Details](Reconciliation-r
 
 ## Downstream
 
-Silver model: [public__film](public__film)
+Silver model: [public__film](public__film) · read by [gold__film_catalog_by_rating](film_catalog_by_rating), [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month)
 
 | Column | Silver | Gold | Other models |
 |---|---|---|---|
-| `film_id` | `public__film.film_id` |  |  |
+| `film_id` | `public__film.film_id` | `gold__film_catalog_by_rating.films` |  |
 | `title` | `public__film.title` |  |  |
 | `description` | `public__film.description` |  |  |
 | `release_year` | `public__film.release_year` |  |  |
 | `language_id` | `public__film.language_id` |  |  |
 | `original_language_id` | `public__film.original_language_id` |  |  |
 | `rental_duration` | `public__film.rental_duration` |  |  |
-| `rental_rate` | `public__film.rental_rate` |  |  |
-| `length` | `public__film.length` |  |  |
-| `replacement_cost` | `public__film.replacement_cost` |  |  |
-| `rating` | `public__film.rating` |  |  |
+| `rental_rate` | `public__film.rental_rate` | `gold__film_catalog_by_rating.average_rental_rate` |  |
+| `length` | `public__film.length` | `gold__film_catalog_by_rating.average_length` |  |
+| `replacement_cost` | `public__film.replacement_cost` | `gold__film_catalog_by_rating.total_replacement_cost` |  |
+| `rating` | `public__film.rating` | `gold__film_catalog_by_rating.rating`, `gold__inventory_by_store_rating.rating`, `gold__rentals_by_film_rating_month.rating` |  |
 | `last_update` | `public__film.last_update` |  |  |
 | `special_features` | `public__film.special_features` |  |  |
 | `fulltext` | `public__film.fulltext` |  |  |

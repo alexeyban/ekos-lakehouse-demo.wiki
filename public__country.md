@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__country.sql` |
 | Materialized | table |
 | Key | country_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -23,10 +24,10 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `country_id` | unique | primary-key | the source's primary key | — |
-| `country_id` | not_null | not-null | the source column is NOT NULL | — |
-| `country` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `country_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `country_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `country` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

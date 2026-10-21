@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__address.sql` |
 | Materialized | table |
 | Key | address_id |
+| Last dbt run | ✅ success in 0.5s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -28,14 +29,14 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `address_id` | unique | primary-key | the source's primary key | — |
-| `address_id` | not_null | not-null | the source column is NOT NULL | — |
-| `address` | not_null | not-null | the source column is NOT NULL | — |
-| `district` | not_null | not-null | the source column is NOT NULL | — |
-| `city_id` | not_null | not-null | the source column is NOT NULL | — |
-| `city_id` | relationships → public__city.city_id | foreign-key | foreign key address_city_id_fkey | — |
-| `phone` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `address_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `address_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `district` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `city_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `city_id` | relationships → public__city.city_id | foreign-key | foreign key address_city_id_fkey | ✅ pass |
+| `phone` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

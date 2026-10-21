@@ -3,6 +3,42 @@
 
 Business-facing columns: silver (conformed entities) and gold (marts). Descriptions come from source comments and mart definitions.
 
+## [gold__film_catalog_by_rating](film_catalog_by_rating) (gold)
+
+| Column | Type | Description | Nullability | Source | PII |
+|---|---|---|---|---|---|
+| `rating` |  | film.rating — column `film.rating` |  | public.film.rating |  |
+| `films` |  | count of film.film_id — count over `film.film_id` |  | public.film.film_id |  |
+| `average_rental_rate` |  | average of film.rental_rate — avg over `film.rental_rate` |  | public.film.rental_rate |  |
+| `average_length` |  | average of film.length — avg over `film.length` |  | public.film.length |  |
+| `total_replacement_cost` |  | sum of film.replacement_cost — sum over `film.replacement_cost` |  | public.film.replacement_cost |  |
+
+## [gold__inventory_by_store_rating](inventory_by_store_rating) (gold)
+
+| Column | Type | Description | Nullability | Source | PII |
+|---|---|---|---|---|---|
+| `store` |  | inventory.store_id — column `inventory.store_id` |  | public.inventory.store_id |  |
+| `rating` |  | film.rating — column `film.rating` |  | public.film.rating |  |
+| `copies` |  | count of inventory.inventory_id — count over `inventory.inventory_id` |  | public.inventory.inventory_id |  |
+| `titles` |  | count distinct inventory.film_id — count distinct over `inventory.film_id` |  | public.inventory.film_id |  |
+
+## [gold__rentals_by_film_rating_month](rentals_by_film_rating_month) (gold)
+
+| Column | Type | Description | Nullability | Source | PII |
+|---|---|---|---|---|---|
+| `rating` |  | film.rating — column `film.rating` |  | public.film.rating |  |
+| `month` |  | month of rental.rented_at — `rental.rented_at` truncated to the month |  | public.rental.rented_at |  |
+| `rentals` |  | count of rental.rental_id — count over `rental.rental_id` |  | public.rental.rental_id |  |
+| `customers` |  | count distinct rental.customer_id — count distinct over `rental.customer_id` |  | public.rental.customer_id |  |
+
+## [gold__rentals_by_store_month](rentals_by_store_month) (gold)
+
+| Column | Type | Description | Nullability | Source | PII |
+|---|---|---|---|---|---|
+| `store` |  | inventory.store_id — column `inventory.store_id` |  | public.inventory.store_id |  |
+| `month` |  | month of rental.rented_at — `rental.rented_at` truncated to the month |  | public.rental.rented_at |  |
+| `rentals` |  | count of rental.rental_id — count over `rental.rental_id` |  | public.rental.rental_id |  |
+
 ## [public__actor](public__actor) (silver)
 
 | Column | Type | Description | Nullability | Source | PII |

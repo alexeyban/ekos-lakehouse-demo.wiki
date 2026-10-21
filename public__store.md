@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__store.sql` |
 | Materialized | table |
 | Key | store_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -24,12 +25,12 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `store_id` | unique | primary-key | the source's primary key | — |
-| `store_id` | not_null | not-null | the source column is NOT NULL | — |
-| `manager_staff_id` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | relationships → public__address.address_id | foreign-key | foreign key store_address_id_fkey | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `store_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `store_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `manager_staff_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | relationships → public__address.address_id | foreign-key | foreign key store_address_id_fkey | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

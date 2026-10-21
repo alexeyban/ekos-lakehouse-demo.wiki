@@ -5,9 +5,7 @@ Source changes are classified each run. Safe classes are committed; breaking cla
 
 ## Waiting for a merge
 
-| Kind | Subject | Summary | Branch |
-|---|---|---|---|
-| gold mart | rentals_by_store_month | propose gold mart rentals_by_store_month | `ekos/gold/rentals_by_store_month/3a4d6f944f8d` |
+_None._
 
 ## Proposals in the repository
 

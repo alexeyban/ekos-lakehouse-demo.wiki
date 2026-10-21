@@ -1,7 +1,7 @@
 <!-- ekos-docs:managed -->
 # Reconciliation results
 
-> Evidence collected 2026-10-21 15:32 UTC at pipeline commit `efeeffd`.
+> Evidence collected 2026-10-21 16:35 UTC at pipeline commit `c86ac88`.
 
 Each table is compared between the source and bronze on every run. A tier that agrees proves nothing unless the planted control — one deliberately altered row — is detected; a missed control marks the result **unverified**.
 

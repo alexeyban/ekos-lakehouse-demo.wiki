@@ -9,7 +9,9 @@
 | File | `dbt/models/silver/public/public__film.sql` |
 | Materialized | table |
 | Key | film_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
+| Read by | [gold__film_catalog_by_rating](film_catalog_by_rating), [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month) |
 
 ## Columns
 
@@ -35,18 +37,18 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `film_id` | unique | primary-key | the source's primary key | — |
-| `film_id` | not_null | not-null | the source column is NOT NULL | — |
-| `title` | not_null | not-null | the source column is NOT NULL | — |
-| `language_id` | not_null | not-null | the source column is NOT NULL | — |
-| `language_id` | relationships → public__language.language_id | foreign-key | foreign key film_language_id_fkey | — |
-| `original_language_id` | relationships → public__language.language_id | foreign-key | foreign key film_original_language_id_fkey | — |
-| `rental_duration` | not_null | not-null | the source column is NOT NULL | — |
-| `rental_rate` | not_null | not-null | the source column is NOT NULL | — |
-| `replacement_cost` | not_null | not-null | the source column is NOT NULL | — |
-| `rating` | accepted_values ['G', 'PG', 'PG-13', 'R', 'NC-17'] | enum-labels | the labels of enum type mpaa_rating | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
-| `fulltext` | not_null | not-null | the source column is NOT NULL | — |
+| `film_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `film_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `title` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `language_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `language_id` | relationships → public__language.language_id | foreign-key | foreign key film_language_id_fkey | ✅ pass |
+| `original_language_id` | relationships → public__language.language_id | foreign-key | foreign key film_original_language_id_fkey | ✅ pass |
+| `rental_duration` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `rental_rate` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `replacement_cost` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `rating` | accepted_values ['G', 'PG', 'PG-13', 'R', 'NC-17'] | enum-labels | the labels of enum type mpaa_rating | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `fulltext` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

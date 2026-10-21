@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__staff.sql` |
 | Materialized | table |
 | Key | staff_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -31,17 +32,17 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `staff_id` | unique | primary-key | the source's primary key | — |
-| `staff_id` | not_null | not-null | the source column is NOT NULL | — |
-| `first_name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_name` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | relationships → public__address.address_id | foreign-key | foreign key staff_address_id_fkey | — |
-| `store_id` | not_null | not-null | the source column is NOT NULL | — |
-| `store_id` | relationships → public__store.store_id | foreign-key | foreign key staff_store_id_fkey | — |
-| `active` | not_null | not-null | the source column is NOT NULL | — |
-| `username` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `staff_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `staff_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `first_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | relationships → public__address.address_id | foreign-key | foreign key staff_address_id_fkey | ✅ pass |
+| `store_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `store_id` | relationships → public__store.store_id | foreign-key | foreign key staff_store_id_fkey | ✅ pass |
+| `active` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `username` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

@@ -59,6 +59,12 @@ flowchart LR
     silver_public__staff["public__staff"]
     silver_public__store["public__store"]
   end
+  subgraph L_gold["Gold"]
+    gold_gold__film_catalog_by_rating[["gold__film_catalog_by_rating"]]
+    gold_gold__inventory_by_store_rating[["gold__inventory_by_store_rating"]]
+    gold_gold__rentals_by_film_rating_month[["gold__rentals_by_film_rating_month"]]
+    gold_gold__rentals_by_store_month[["gold__rentals_by_store_month"]]
+  end
   bronze_bronze_public_actor --> silver_public__actor
   bronze_bronze_public_address --> silver_public__address
   bronze_bronze_public_category --> silver_public__category
@@ -75,6 +81,14 @@ flowchart LR
   bronze_bronze_public_rental --> silver_public__rental
   bronze_bronze_public_staff --> silver_public__staff
   bronze_bronze_public_store --> silver_public__store
+  silver_public__film --> gold_gold__film_catalog_by_rating
+  silver_public__film --> gold_gold__inventory_by_store_rating
+  silver_public__film --> gold_gold__rentals_by_film_rating_month
+  silver_public__inventory --> gold_gold__inventory_by_store_rating
+  silver_public__inventory --> gold_gold__rentals_by_film_rating_month
+  silver_public__inventory --> gold_gold__rentals_by_store_month
+  silver_public__rental --> gold_gold__rentals_by_film_rating_month
+  silver_public__rental --> gold_gold__rentals_by_store_month
   source_public_actor --> bronze_bronze_public_actor
   source_public_address --> bronze_bronze_public_address
   source_public_category --> bronze_bronze_public_category
@@ -101,14 +115,14 @@ flowchart LR
 | [public.city](public.city) | `bronze_public.city` | [public__city](public__city) |  |
 | [public.country](public.country) | `bronze_public.country` | [public__country](public__country) |  |
 | [public.customer](public.customer) | `bronze_public.customer` | [public__customer](public__customer) |  |
-| [public.film](public.film) | `bronze_public.film` | [public__film](public__film) |  |
+| [public.film](public.film) | `bronze_public.film` | [public__film](public__film) | [gold__film_catalog_by_rating](film_catalog_by_rating), [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month) |
 | [public.film_actor](public.film_actor) | `bronze_public.film_actor` | [public__film_actor](public__film_actor) |  |
 | [public.film_category](public.film_category) | `bronze_public.film_category` | [public__film_category](public__film_category) |  |
 | [public.film_embedding](public.film_embedding) | `bronze_public.film_embedding` | [public__film_embedding](public__film_embedding) |  |
-| [public.inventory](public.inventory) | `bronze_public.inventory` | [public__inventory](public__inventory) |  |
+| [public.inventory](public.inventory) | `bronze_public.inventory` | [public__inventory](public__inventory) | [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month) |
 | [public.language](public.language) | `bronze_public.language` | [public__language](public__language) |  |
 | [public.payment](public.payment) | `bronze_public.payment` | [public__payment](public__payment) |  |
-| [public.rental](public.rental) | `bronze_public.rental` | [public__rental](public__rental) |  |
+| [public.rental](public.rental) | `bronze_public.rental` | [public__rental](public__rental) | [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month) |
 | [public.staff](public.staff) | `bronze_public.staff` | [public__staff](public__staff) |  |
 | [public.store](public.store) | `bronze_public.store` | [public__store](public__store) |  |
 

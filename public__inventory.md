@@ -9,7 +9,9 @@
 | File | `dbt/models/silver/public/public__inventory.sql` |
 | Materialized | table |
 | Key | inventory_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
+| Read by | [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month) |
 
 ## Columns
 
@@ -24,13 +26,13 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `inventory_id` | unique | primary-key | the source's primary key | — |
-| `inventory_id` | not_null | not-null | the source column is NOT NULL | — |
-| `film_id` | not_null | not-null | the source column is NOT NULL | — |
-| `film_id` | relationships → public__film.film_id | foreign-key | foreign key inventory_film_id_fkey | — |
-| `store_id` | not_null | not-null | the source column is NOT NULL | — |
-| `store_id` | relationships → public__store.store_id | foreign-key | foreign key inventory_store_id_fkey | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `inventory_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `inventory_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `film_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `film_id` | relationships → public__film.film_id | foreign-key | foreign key inventory_film_id_fkey | ✅ pass |
+| `store_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `store_id` | relationships → public__store.store_id | foreign-key | foreign key inventory_store_id_fkey | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

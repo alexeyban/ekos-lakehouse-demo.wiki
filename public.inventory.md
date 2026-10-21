@@ -62,11 +62,11 @@ Last reconciliation: **✅ green** — control fired. [Details](Reconciliation-r
 
 ## Downstream
 
-Silver model: [public__inventory](public__inventory)
+Silver model: [public__inventory](public__inventory) · read by [gold__inventory_by_store_rating](inventory_by_store_rating), [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month)
 
 | Column | Silver | Gold | Other models |
 |---|---|---|---|
-| `inventory_id` | `public__inventory.inventory_id` |  |  |
-| `film_id` | `public__inventory.film_id` |  |  |
-| `store_id` | `public__inventory.store_id` |  |  |
+| `inventory_id` | `public__inventory.inventory_id` | `gold__inventory_by_store_rating.copies` |  |
+| `film_id` | `public__inventory.film_id` | `gold__inventory_by_store_rating.titles` |  |
+| `store_id` | `public__inventory.store_id` | `gold__inventory_by_store_rating.store`, `gold__rentals_by_store_month.store` |  |
 | `last_update` | `public__inventory.last_update` |  |  |

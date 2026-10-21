@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__category.sql` |
 | Materialized | table |
 | Key | category_id |
+| Last dbt run | ✅ success in 0.5s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -23,10 +24,10 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `category_id` | unique | primary-key | the source's primary key | — |
-| `category_id` | not_null | not-null | the source column is NOT NULL | — |
-| `name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| `category_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `category_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

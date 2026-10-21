@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__payment.sql` |
 | Materialized | table |
 | Key | payment_date, payment_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -27,14 +28,14 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| _model_ | unique combination (payment_date, payment_id) | primary-key | the source's primary key | — |
-| `payment_id` | not_null | not-null | the source column is NOT NULL | — |
-| `customer_id` | not_null | not-null | the source column is NOT NULL | — |
-| `staff_id` | not_null | not-null | the source column is NOT NULL | — |
-| `rental_id` | not_null | not-null | the source column is NOT NULL | — |
-| `amount` | not_null | not-null | the source column is NOT NULL | — |
-| `payment_date` | not_null | not-null | the source column is NOT NULL | — |
-| `uuid` | not_null | not-null | the source column is NOT NULL | — |
+| _model_ | unique combination (payment_date, payment_id) | primary-key | the source's primary key | ✅ pass |
+| `payment_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `customer_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `staff_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `rental_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `amount` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `payment_date` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `uuid` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__customer.sql` |
 | Materialized | table |
 | Key | customer_id |
+| Last dbt run | ✅ success in 0.4s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -32,17 +33,17 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `customer_id` | unique | primary-key | the source's primary key | — |
-| `customer_id` | not_null | not-null | the source column is NOT NULL | — |
-| `store_id` | not_null | not-null | the source column is NOT NULL | — |
-| `store_id` | relationships → public__store.store_id | foreign-key | foreign key customer_store_id_fkey | — |
-| `first_name` | not_null | not-null | the source column is NOT NULL | — |
-| `last_name` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | not_null | not-null | the source column is NOT NULL | — |
-| `address_id` | relationships → public__address.address_id | foreign-key | foreign key customer_address_id_fkey | — |
-| `activebool` | not_null | not-null | the source column is NOT NULL | — |
-| `create_date` | not_null | not-null | the source column is NOT NULL | — |
-| `uuid` | not_null | not-null | the source column is NOT NULL | — |
+| `customer_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `customer_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `store_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `store_id` | relationships → public__store.store_id | foreign-key | foreign key customer_store_id_fkey | ✅ pass |
+| `first_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `last_name` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `address_id` | relationships → public__address.address_id | foreign-key | foreign key customer_address_id_fkey | ✅ pass |
+| `activebool` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `create_date` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `uuid` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

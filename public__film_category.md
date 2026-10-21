@@ -9,6 +9,7 @@
 | File | `dbt/models/silver/public/public__film_category.sql` |
 | Materialized | table |
 | Key | film_id, category_id |
+| Last dbt run | ✅ success in 0.3s |
 | Health | ✅ healthy |
 
 ## Columns
@@ -23,12 +24,12 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| _model_ | unique combination (film_id, category_id) | primary-key | the source's primary key | — |
-| `film_id` | not_null | not-null | the source column is NOT NULL | — |
-| `film_id` | relationships → public__film.film_id | foreign-key | foreign key film_category_film_id_fkey | — |
-| `category_id` | not_null | not-null | the source column is NOT NULL | — |
-| `category_id` | relationships → public__category.category_id | foreign-key | foreign key film_category_category_id_fkey | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
+| _model_ | unique combination (film_id, category_id) | primary-key | the source's primary key | ✅ pass |
+| `film_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `film_id` | relationships → public__film.film_id | foreign-key | foreign key film_category_film_id_fkey | ✅ pass |
+| `category_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `category_id` | relationships → public__category.category_id | foreign-key | foreign key film_category_category_id_fkey | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 

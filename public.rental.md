@@ -72,14 +72,14 @@ Last reconciliation: **✅ green** — control fired. [Details](Reconciliation-r
 
 ## Downstream
 
-Silver model: [public__rental](public__rental)
+Silver model: [public__rental](public__rental) · read by [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month)
 
 | Column | Silver | Gold | Other models |
 |---|---|---|---|
-| `rental_id` | `public__rental.rental_id` |  |  |
-| `rented_at` | `public__rental.rented_at` |  |  |
+| `rental_id` | `public__rental.rental_id` | `gold__rentals_by_film_rating_month.rentals`, `gold__rentals_by_store_month.rentals` |  |
+| `rented_at` | `public__rental.rented_at` | `gold__rentals_by_film_rating_month.month`, `gold__rentals_by_store_month.month` |  |
 | `inventory_id` | `public__rental.inventory_id` |  |  |
-| `customer_id` | `public__rental.customer_id` |  |  |
+| `customer_id` | `public__rental.customer_id` | `gold__rentals_by_film_rating_month.customers` |  |
 | `return_date` | `public__rental.return_date` |  |  |
 | `staff_id` | `public__rental.staff_id` |  |  |
 | `last_update` | `public__rental.last_update` |  |  |

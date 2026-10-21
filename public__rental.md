@@ -9,7 +9,9 @@
 | File | `dbt/models/silver/public/public__rental.sql` |
 | Materialized | table |
 | Key | rental_id |
+| Last dbt run | ✅ success in 0.6s |
 | Health | ✅ healthy |
+| Read by | [gold__rentals_by_film_rating_month](rentals_by_film_rating_month), [gold__rentals_by_store_month](rentals_by_store_month) |
 
 ## Columns
 
@@ -28,17 +30,17 @@
 
 | Column | Test | Rule | Evidence | Last result |
 |---|---|---|---|---|
-| `rental_id` | unique | primary-key | the source's primary key | — |
-| `rental_id` | not_null | not-null | the source column is NOT NULL | — |
-| `rented_at` | not_null | not-null | the source column is NOT NULL | — |
-| `inventory_id` | not_null | not-null | the source column is NOT NULL | — |
-| `inventory_id` | relationships → public__inventory.inventory_id | foreign-key | foreign key rental_inventory_id_fkey | — |
-| `customer_id` | not_null | not-null | the source column is NOT NULL | — |
-| `customer_id` | relationships → public__customer.customer_id | foreign-key | foreign key rental_customer_id_fkey | — |
-| `staff_id` | not_null | not-null | the source column is NOT NULL | — |
-| `staff_id` | relationships → public__staff.staff_id | foreign-key | foreign key rental_staff_id_fkey | — |
-| `last_update` | not_null | not-null | the source column is NOT NULL | — |
-| `uuid` | not_null | not-null | the source column is NOT NULL | — |
+| `rental_id` | unique | primary-key | the source's primary key | ✅ pass |
+| `rental_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `rented_at` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `inventory_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `inventory_id` | relationships → public__inventory.inventory_id | foreign-key | foreign key rental_inventory_id_fkey | ✅ pass |
+| `customer_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `customer_id` | relationships → public__customer.customer_id | foreign-key | foreign key rental_customer_id_fkey | ✅ pass |
+| `staff_id` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `staff_id` | relationships → public__staff.staff_id | foreign-key | foreign key rental_staff_id_fkey | ✅ pass |
+| `last_update` | not_null | not-null | the source column is NOT NULL | ✅ pass |
+| `uuid` | not_null | not-null | the source column is NOT NULL | ✅ pass |
 
 ## SQL
 
