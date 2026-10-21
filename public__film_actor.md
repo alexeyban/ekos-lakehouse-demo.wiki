@@ -19,6 +19,7 @@
 | `actor_id` | `integer` |  | not_null, relationships → public__actor.actor_id | [public.film_actor.actor_id](public.film_actor) | pass-through |
 | `film_id` | `integer` |  | not_null, relationships → public__film.film_id | [public.film_actor.film_id](public.film_actor) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.film_actor.last_update](public.film_actor) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

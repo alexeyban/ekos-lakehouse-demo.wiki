@@ -28,6 +28,7 @@
 | `active` | `integer` |  |  | [public.customer.active](public.customer) | pass-through |
 | `uuid` | `uuid` |  | not_null | [public.customer.uuid](public.customer) | pass-through |
 | `loyalty_tier` | `varchar` |  |  | [public.customer.loyalty_tier](public.customer) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `latest."_ekos_loaded_at"` |
 
 ## Tests
 

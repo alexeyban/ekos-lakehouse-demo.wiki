@@ -19,6 +19,7 @@
 | `language_id` | `integer` |  | unique, not_null | [public.language.language_id](public.language) | pass-through |
 | `name` | `varchar` |  | not_null | [public.language.name](public.language) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.language.last_update](public.language) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

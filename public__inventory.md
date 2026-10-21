@@ -21,6 +21,7 @@
 | `film_id` | `integer` |  | not_null, relationships → public__film.film_id | [public.inventory.film_id](public.inventory) | pass-through |
 | `store_id` | `integer` |  | not_null, relationships → public__store.store_id | [public.inventory.store_id](public.inventory) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.inventory.last_update](public.inventory) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `latest."_ekos_loaded_at"` |
 
 ## Tests
 

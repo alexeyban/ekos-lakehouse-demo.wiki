@@ -19,6 +19,7 @@
 | `film_id` | `integer` |  | unique, not_null, relationships → public__film.film_id | [public.film_embedding.film_id](public.film_embedding) | pass-through |
 | `embedding` | `array(real)` |  | not_null | [public.film_embedding.embedding](public.film_embedding) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.film_embedding.last_update](public.film_embedding) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

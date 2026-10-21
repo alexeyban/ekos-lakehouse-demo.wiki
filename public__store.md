@@ -20,6 +20,7 @@
 | `manager_staff_id` | `integer` |  | not_null | [public.store.manager_staff_id](public.store) | pass-through |
 | `address_id` | `integer` |  | not_null, relationships → public__address.address_id | [public.store.address_id](public.store) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.store.last_update](public.store) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

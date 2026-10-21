@@ -25,6 +25,7 @@
 | `staff_id` | `integer` |  | not_null, relationships → public__staff.staff_id | [public.rental.staff_id](public.rental) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.rental.last_update](public.rental) | pass-through |
 | `uuid` | `uuid` |  | not_null | [public.rental.uuid](public.rental) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `latest."_ekos_loaded_at"` |
 
 ## Tests
 

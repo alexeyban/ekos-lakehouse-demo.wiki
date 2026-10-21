@@ -20,6 +20,7 @@
 | `first_name` | `varchar` |  | not_null | [public.actor.first_name](public.actor) | pass-through |
 | `last_name` | `varchar` |  | not_null | [public.actor.last_name](public.actor) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.actor.last_update](public.actor) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

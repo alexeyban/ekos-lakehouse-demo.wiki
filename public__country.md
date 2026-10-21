@@ -19,6 +19,7 @@
 | `country_id` | `integer` |  | unique, not_null | [public.country.country_id](public.country) | pass-through |
 | `country` | `varchar` |  | not_null | [public.country.country](public.country) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.country.last_update](public.country) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

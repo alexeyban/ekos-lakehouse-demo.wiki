@@ -19,6 +19,7 @@
 | `film_id` | `integer` |  | not_null, relationships → public__film.film_id | [public.film_category.film_id](public.film_category) | pass-through |
 | `category_id` | `integer` |  | not_null, relationships → public__category.category_id | [public.film_category.category_id](public.film_category) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.film_category.last_update](public.film_category) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

@@ -20,6 +20,7 @@
 | `city` | `varchar` |  | not_null | [public.city.city](public.city) | pass-through |
 | `country_id` | `integer` |  | not_null, relationships → public__country.country_id | [public.city.country_id](public.city) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.city.last_update](public.city) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

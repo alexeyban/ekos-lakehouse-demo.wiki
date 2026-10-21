@@ -19,6 +19,7 @@
 | `category_id` | `integer` |  | unique, not_null | [public.category.category_id](public.category) | pass-through |
 | `name` | `varchar` |  | not_null | [public.category.name](public.category) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.category.last_update](public.category) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

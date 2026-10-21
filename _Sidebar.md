@@ -48,6 +48,7 @@
     - [inventory_by_store_rating](inventory_by_store_rating)
     - [rentals_by_film_rating_month](rentals_by_film_rating_month)
     - [rentals_by_store_month](rentals_by_store_month)
+  - [dbt docs](dbt-docs)
 - [Lineage](Lineage)
   - [Column lineage (STTM)](Column-lineage-(STTM))
 - [Data quality & reconciliation](Data-quality-&-reconciliation)

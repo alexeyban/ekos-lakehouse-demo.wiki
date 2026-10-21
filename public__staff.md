@@ -27,6 +27,7 @@
 | `password` | `varchar` |  |  | [public.staff.password](public.staff) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.staff.last_update](public.staff) | pass-through |
 | `picture` | `varbinary` |  |  | [public.staff.picture](public.staff) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

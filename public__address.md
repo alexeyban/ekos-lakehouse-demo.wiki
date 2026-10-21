@@ -24,6 +24,7 @@
 | `postal_code` | `varchar` |  |  | [public.address.postal_code](public.address) | pass-through |
 | `phone` | `varchar` |  | not_null | [public.address.phone](public.address) | pass-through |
 | `last_update` | `timestamp(6) with time zone` |  | not_null | [public.address.last_update](public.address) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 

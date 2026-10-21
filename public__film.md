@@ -32,6 +32,7 @@
 | `special_features` | `array(varchar)` |  |  | [public.film.special_features](public.film) | pass-through |
 | `fulltext` | `varchar` |  | not_null | [public.film.fulltext](public.film) | pass-through |
 | `length_hours` | `decimal(4,2)` |  |  | [public.film.length_hours](public.film) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `latest."_ekos_loaded_at"` |
 
 ## Tests
 

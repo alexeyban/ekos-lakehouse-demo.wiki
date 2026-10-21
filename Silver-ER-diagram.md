@@ -10,6 +10,7 @@ erDiagram
     varchar first_name
     varchar last_name
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__address {
     integer address_id PK
@@ -20,22 +21,26 @@ erDiagram
     varchar postal_code
     varchar phone
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__category {
     integer category_id PK
     varchar name
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__city {
     integer city_id PK
     varchar city
     integer country_id FK
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__country {
     integer country_id PK
     varchar country
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__customer {
     integer customer_id PK
@@ -50,6 +55,7 @@ erDiagram
     integer active
     uuid uuid
     varchar loyalty_tier
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__film {
     integer film_id PK
@@ -67,32 +73,38 @@ erDiagram
     array special_features
     varchar fulltext
     decimal length_hours
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__film_actor {
     integer actor_id PK,FK
     integer film_id PK,FK
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__film_category {
     integer film_id PK,FK
     integer category_id PK,FK
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__film_embedding {
     integer film_id PK,FK
     array embedding
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__inventory {
     integer inventory_id PK
     integer film_id FK
     integer store_id FK
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__language {
     integer language_id PK
     varchar name
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__payment {
     integer payment_id PK
@@ -102,6 +114,7 @@ erDiagram
     decimal amount
     timestamp_with_time_zone payment_date PK
     uuid uuid
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__rental {
     integer rental_id PK
@@ -112,6 +125,7 @@ erDiagram
     integer staff_id FK
     timestamp_with_time_zone last_update
     uuid uuid
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__staff {
     integer staff_id PK
@@ -125,12 +139,14 @@ erDiagram
     varchar password
     timestamp_with_time_zone last_update
     varbinary picture
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__store {
     integer store_id PK
     integer manager_staff_id
     integer address_id FK
     timestamp_with_time_zone last_update
+    timestamp_with_time_zone _ekos_bronze_loaded_at
   }
   public__address }o--|| public__city : "city_id"
   public__city }o--|| public__country : "country_id"

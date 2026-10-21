@@ -23,6 +23,7 @@
 | `amount` | `decimal(5,2)` |  | not_null | [public.payment.amount](public.payment) | pass-through |
 | `payment_date` | `timestamp(6) with time zone` |  | not_null | [public.payment.payment_date](public.payment) | pass-through |
 | `uuid` | `uuid` |  | not_null | [public.payment.uuid](public.payment) | pass-through |
+| `_ekos_bronze_loaded_at` | `timestamp(6) with time zone` |  |  |  | `bronze."_ekos_loaded_at"` |
 
 ## Tests
 
